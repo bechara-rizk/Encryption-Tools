@@ -8,3 +8,7 @@ mysite/.DS_Store
 mysite/Encryption_Tools/.DS_Store
 **/.DS_Store
 **/tempCodeRunnerFile.py
+.env
+venv/
+__pycache__/
+db.sqlite3
